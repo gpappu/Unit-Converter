@@ -5,8 +5,21 @@ const volLitEl = document.getElementById("vol-lit")
 const kgLbEl = document.getElementById("kg-lb")
 const convertButton = document.getElementById("convert")
 const numberToConvertEl= document.getElementById("number-to-convert")
+convertButton.disabled=true
 
 let numberToConvert, meters, feet, litres, gallons, kilograms
+
+
+numberToConvertEl.addEventListener("input", function()
+{
+    if(numberToConvertEl.value === "" || Number(numberToConvertEl.value)===NaN)
+    {
+        convertButton.disabled = true
+    }
+    else{
+        convertButton.disabled = false
+    }
+})
 
 convertButton.addEventListener("click", function()
 {
