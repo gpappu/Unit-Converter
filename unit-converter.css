@@ -1,0 +1,126 @@
+body{
+    margin: 0px;
+    background: #1F2937;
+}
+
+.hero{
+    width: 550px;
+    height: 225px;
+    margin: 0px;
+    background: #6943FF;
+    margin: auto;
+    border-radius: 15px;
+
+}
+h1 {
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-style:Extra Bold;
+    font-size: 24px;
+    line-height: 38px;
+    letter-spacing: -3%;
+    text-align: center;
+    color: #ffffff;
+    margin: 5px 51px;
+}
+
+.container {
+    border: 4px solid #ecebf0;
+    border-radius: 15px;
+    width: 560px;
+    height: 670px;
+    margin: auto;
+}
+
+#number-to-convert{
+    display: block;
+    width: 211px;
+    height: 51.23px;
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 14px;
+    line-height: 51.23px;
+    letter-spacing: 0%;
+    margin: auto;
+    text-align: center;
+    background: #6943FF;
+    color: #ecebf0;
+    border: 2px solid #e9e8ef;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+input:focus::placeholder {
+    color: transparent;
+}
+
+#number-to-convert:focus,
+#number-to-convert:not(:placeholder-shown) {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+#convert {
+    width: 117;
+    height: 42;
+    opacity: 1;
+    border-radius: 5px;
+    background: #e9e8ef;
+    color: #3D3D3D;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;    
+    display: block;
+    margin: 25px auto;
+    border: 2px solid #e9e8ef;
+    padding: 6px 20px;
+}
+
+.card {
+    width:500px;
+    height: 108.57px;
+    border-radius: 4.68px;
+    background: #273549;
+    margin: 25px auto;
+    box-sizing: border-box;
+    
+}
+
+.conversion-text, .conversion-results{
+    width: 346px;
+    height: 25px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin:0px auto;
+    color: #CCC1FF;
+    padding-top: 31px;
+   
+}
+.conversion-results{
+    width: 472px;
+    height: 34px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin:0px auto;
+    color: #CCC1FF;
+    padding-top: 15px;
+    padding-bottom:15px;
+
+}
+
+input::placeholder{
+    font-size: 14px;
+    color: #CCC1FF;
+    vertical-align: middle;
+    line-height: 51.23px;
+}
