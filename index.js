@@ -12,7 +12,7 @@ let numberToConvert, meters, feet, litres, gallons, kilograms
 
 numberToConvertEl.addEventListener("input", function()
 {
-    if(numberToConvertEl.value === "" || Number(numberToConvertEl.value)===NaN)
+    if(numberToConvertEl.value === "" || isNaN(Number(numberToConvertEl.value)))
     {
         convertButton.disabled = true
     }
